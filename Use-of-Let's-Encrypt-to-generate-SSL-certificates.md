@@ -61,7 +61,7 @@ sudo certbot certonly \
   --dns-google-credentials /Volumes/ryvault1/opencontext/keys/opencontext-py-gce.json \
   --dns-google-propagation-seconds 120 \
   --agree-tos -m raymond.yee@gmail.com --no-eff-email \
-  -d "*.opencontext.org"
+  -d "*.opencontext.org" -d "opencontext.org"
 ```
 
 When I ran certbot on 2019.10.04 (after having a cert already in place that was not near renewal time): I get a message like:
